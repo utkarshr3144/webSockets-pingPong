@@ -76,6 +76,10 @@ http://localhost:5173
 4. If the message is `"ping"`, the server responds with `"pong"`.
 5. The frontend displays the response.
 
+##DEMO
+<img width="1866" height="1130" alt="image" src="https://github.com/user-attachments/assets/1894739f-e1a5-4871-bea4-b5234146f885" />
+
+
 ## 📄 License
 
 This project is for learning purposes.
