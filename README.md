@@ -77,7 +77,7 @@ http://localhost:5173
 5. The frontend displays the response.
 
 ##DEMO
-<img width="1866" height="1130" alt="image" src="https://github.com/user-attachments/assets/1894739f-e1a5-4871-bea4-b5234146f885" />
+<img width="1856" height="1060" alt="image" src="https://github.com/user-attachments/assets/bec3ab8c-2b85-412e-8876-1f374b82aacb" />
 
 
 ## 📄 License
